@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/3424505065_2840115676_3686899976.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_3152445335_1087137209.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_427429681_126816275.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_2830233741_4070698010.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_1341117433_1439042983.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_1530275952_1785693022.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_1273835417_298048356.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_1336138486_922333168.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_2078855156_571044151.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/scale_encode2/1080p60/partial_movie_files/VAR_2x2_Encoding/1328590383_789064381_1863247735.mp4'

@@ -1,0 +1,7 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/avishka/kumal/repo/manim/media/videos/mask_comp/1080p60/partial_movie_files/MaskComparison/3424505065_2108783718_852599318.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/mask_comp/1080p60/partial_movie_files/MaskComparison/1328590383_3233332262_2438266374.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/mask_comp/1080p60/partial_movie_files/MaskComparison/1328590383_3269106288_2240451411.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/mask_comp/1080p60/partial_movie_files/MaskComparison/1328590383_225556114_1927184627.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/mask_comp/1080p60/partial_movie_files/MaskComparison/1328590383_1304023047_2794384894.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/mask_comp/1080p60/partial_movie_files/MaskComparison/1328590383_4150876196_2654749100.mp4'

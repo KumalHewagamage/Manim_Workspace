@@ -1,0 +1,11 @@
+# This file is used internally by FFMPEG.
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/3424505065_1462252662_4152715262.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_2631580503_3149615053.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_1683111706_4006784468.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_2631580503_215146709.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_669806331_281586368.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_1099396308_4096577254.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_2197466548_2349093838.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_803949778_3036083269.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_3744553887_2542424264.mp4'
+file 'file:/home/avishka/kumal/repo/manim/media/videos/ar_math/1080p60/partial_movie_files/AREquation/1328590383_4150876196_2928030669.mp4'
